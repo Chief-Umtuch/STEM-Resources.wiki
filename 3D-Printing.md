@@ -3,6 +3,7 @@
 - Fusion 360 - [Website](https://www.autodesk.com/products/fusion-360/overview) - [Tutorials](https://www.autodesk.com/products/fusion-360/get-started)
 - Blender - [Website](https://www.blender.org/) - [Tutorials](https://www.blender.org/support/)
 - Sculptris - [Website](https://pixologic.com/sculptris/) - [Tutorials](https://pixologic.com/sculptris/features/)
+- SketchUp - [Website](https://www.sketchup.com/) - [Tutorials](https://www.sketchup.com/learn)
 # Websites
 - 
 # Video Channels 
