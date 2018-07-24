@@ -5,7 +5,7 @@
 - Sculptris - [Website](https://pixologic.com/sculptris/) - [Tutorials](https://pixologic.com/sculptris/features/)
 - SketchUp - [Website](https://www.sketchup.com/) - [Tutorials](https://www.sketchup.com/learn)
 # Websites
-- 
+- [Thingiverse](https://www.thingiverse.com/) - "MakerBot's Thingiverse is a thriving design community for discovering, making, and sharing 3D printable things."
 # Video Channels 
 - 3D Printing
   - Make Anything - [YouTube](https://www.youtube.com/channel/UCVc6AHfGw9b2zOE_ZGfmsnw) - [Website](https://www.makeanything.design/)
