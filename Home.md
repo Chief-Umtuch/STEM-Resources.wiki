@@ -3,5 +3,5 @@ Welcome to the STEM-Resources wiki!
 - [[Course Syllabus]]
 - [[Learning Targets]]
 - Topics
--- [[3D Printing]]
--- [[Lego Robotics]]
+  - [[3D Printing]]
+  - [[Lego Robotics]]
