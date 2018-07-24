@@ -1,7 +1,7 @@
 Welcome to the STEM-Resources wiki!
 # Class Resources
 - [[Course Syllabus]]
-- [[Grades]]
+- Grades
   - [[5th Grade]]
   - [[6th Grade]]
   - [[7th Grade]]
