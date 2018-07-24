@@ -1,8 +1,8 @@
 # [[5th Grade]]
-- 
+- [[Learning Targets]]
 # [[6th Grade]]
-- 
+- [[Learning Targets]]
 # [[7th Grade]]
--  
+- [[Learning Targets]]
 # [[8th Grade]]
-- 
+- [[Learning Targets]]
