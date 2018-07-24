@@ -2,7 +2,7 @@
 - Tinkercad - [Website](https://www.tinkercad.com/) - [Tutorials](https://www.tinkercad.com/learn/)
 - Fusion 360 - [Website](https://www.autodesk.com/products/fusion-360/overview) - [Tutorials](https://www.autodesk.com/products/fusion-360/get-started)
 - Blender - [Website](https://www.blender.org/) - [Tutorials](https://www.blender.org/support/)
-- 
+- Sculptris - [Website](https://pixologic.com/sculptris/) - [Tutorials](https://pixologic.com/sculptris/features/)
 # Websites
 - 
 # Video Channels 
