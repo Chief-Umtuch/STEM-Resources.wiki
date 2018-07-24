@@ -12,6 +12,3 @@
 - 3D Modeling
   - Tutor4u - [YouTube](https://www.youtube.com/channel/UCJspWFXSL1guQPdFqh4lFjQ) - [Website](http://www.blenderhut.com/)
   - Wintergatan - [YouTube](https://www.youtube.com/user/wintergatan2000) - [Website](http://www.wintergatan.net/)
-
-- asdf - [YouTube]() - [Website]()
-- asdf - [YouTube]() - [Website]()
