@@ -4,7 +4,7 @@
 - 
 # Video Channels 
 - 3D Printing
-  - Make Anything - [YouTube](https://www.youtube.com/channel/UCVc6AHfGw9b2zOE_ZGfmsnw) - [Website](https://www.makeanything.design/)]
+  - Make Anything - [YouTube](https://www.youtube.com/channel/UCVc6AHfGw9b2zOE_ZGfmsnw) - [Website](https://www.makeanything.design/)
   - Maker's Muse - [YouTube](https://www.youtube.com/user/TheMakersMuse/) - [Website](https://www.makersmuse.com/)
 - 3D Modeling
   - Tutor4u - [YouTube](https://www.youtube.com/channel/UCJspWFXSL1guQPdFqh4lFjQ) - [Website](http://www.blenderhut.com/)
