@@ -1,1 +1,2 @@
 - [[Learning Targets]]
+- [[Course Syllabus]]
