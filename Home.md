@@ -4,4 +4,7 @@ Welcome to the STEM-Resources wiki!
 - [[Learning Targets]]
 - Topics
   - [[3D Printing]]
+  - [[Coding]]
   - [[Lego Robotics]]
+  - [[Vinyl Cutting]]
+
